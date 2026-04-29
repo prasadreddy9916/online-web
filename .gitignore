@@ -1,4 +1,10 @@
+# compiled files 
 __pycache__/
 *.pyc
 
+# env file 
 .env
+
+# virtual env
+venv/
+
